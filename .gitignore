@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+
+# data and results (large, or under a data use agreement: never commit MIMIC)
+data/
+results/
+*.parquet
+
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+.env
